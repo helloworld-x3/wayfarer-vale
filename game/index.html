@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wayfarer Vale — an open-world errand</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game" aria-label="Wayfarer Vale game canvas"></canvas>
+
+<div id="title" class="overlay">
+  <div class="panel title-panel">
+    <div class="kicker">AN OPEN-WORLD ERRAND</div>
+    <h1>Wayfarer<br>Vale</h1>
+    <p class="blurb">The vale's parcels have scattered, its beacons have gone dark,
+      and Elder Mara is waiting in Emberwick Market. Explore on foot, take the
+      little red roadster across the river bridge, and bring the valley home
+      before nightfall.</p>
+    <div class="controls">
+      <span><b>WASD / Arrows</b> move &amp; drive</span>
+      <span><b>Shift</b> sprint</span>
+      <span><b>E</b> talk · enter car · light beacon</span>
+      <span><b>H</b> help</span><span><b>P</b> pause</span>
+      <span><b>M</b> mute</span><span><b>V</b> rain</span>
+    </div>
+    <button id="startBtn" type="button">Start exploring&nbsp; →</button>
+    <div class="hint">or press Enter</div>
+  </div>
+</div>
+
+<div id="win" class="overlay hidden">
+  <div class="panel win-panel">
+    <div class="kicker">THE VALE GLOWS AGAIN</div>
+    <h1 class="win-title">Wayfarer,<br>well travelled.</h1>
+    <p class="blurb">Every parcel delivered, every beacon lit. Emberwick
+      Market rings its evening bell for you.</p>
+    <div id="winStats" class="stats"></div>
+    <button id="restartBtn" type="button">Play again&nbsp; (R)</button>
+  </div>
+</div>
+
+<div id="help" class="overlay hidden dim">
+  <div class="panel help-panel">
+    <h2>How to wander</h2>
+    <ul>
+      <li><b>WASD / Arrow keys</b> — walk, or drive when in the roadster</li>
+      <li><b>Shift</b> — sprint (uses stamina)</li>
+      <li><b>E</b> — talk, enter / leave the roadster, light a beacon</li>
+      <li><b>Follow the gold marker</b> — on the minimap and at the screen edge</li>
+      <li><b>Coins</b> — 30 are hidden around the vale; grab what you pass</li>
+      <li><b>H</b> help · <b>P / Esc</b> pause · <b>M</b> mute · <b>V</b> rain · <b>R</b> restart</li>
+    </ul>
+    <p>Cross the river only at the stone bridge. The roadster is parked
+       just east of Emberwick Market — it makes the harbor run much faster.</p>
+    <button id="helpClose" type="button">Back to the vale</button>
+  </div>
+</div>
+
+<div id="pause" class="overlay hidden dim">
+  <div class="panel pause-panel">
+    <h2>Paused</h2>
+    <p>The vale waits for you.</p>
+    <button id="resumeBtn" type="button">Resume&nbsp; (P)</button>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
